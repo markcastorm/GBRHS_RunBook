@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Pipeline output
+downloads/
+output/
+logs/
+
+# Release tracker (runtime state)
+release_tracker.json
+
+# Project reference files
+Project information/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
